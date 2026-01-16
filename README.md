@@ -1,26 +1,41 @@
 # Caravel Board
 
-This repo provides firmware examples, flash programming and diagnostic tools for testing
-Open MPW and chipIgnite projects using Caravel.  It also provides schematics, layout and gerber files for PCB evaluation and breakout boards.
+<div align="center">
+  <img src="firmware/chipignite/_docs/chipfoundry_color.png" alt="ChipFoundry Logo" width="200"/>
+</div>
 
-## MPW-2 & MPW-3 Project Owners
+**ChipFoundry** - Firmware and hardware support for chipIgnite projects using Caravel.
 
-See the README for the the Nucleo automated [test setup here](firmware/mpw2-5/nucleo)
+This repository provides firmware examples, flash programming tools, and diagnostic utilities for testing chipIgnite projects using the Caravel SoC. It also includes schematics, layout files, and Gerber files for PCB evaluation and breakout boards.
 
-## chipIgnite Projects (including Stanford)
+## chipIgnite Projects
 
-See the README for testing projects here -- https://github.com/efabless/caravel_board/tree/main/firmware/chipignite#readme
+<div align="center">
+  <img src="firmware/chipignite/_docs/chipignite-logo-blue.png" alt="chipIgnite Logo" width="300"/>
+</div>
+
+This repository is optimized for chipIgnite shuttle projects. For detailed testing instructions and firmware examples, see the [chipIgnite README](https://github.com/chipfoundry/caravel_board/tree/main/firmware/chipignite#readme).
+
+### Quick Start
+
+The `firmware/chipignite/` directory contains all the tools and examples you need to get started with your chipIgnite project.
 
 ## Firmware
 
-You will need python 3.6 or later.  
+### Requirements
 
-To program Caravel, connect the evaluation board using a USB micro B connector.
+- Python 3.6 or later
+- RISC-V toolchain (see installation instructions below)
+- USB micro B cable for connecting the evaluation board
+
+### Getting Started with chipIgnite
+
+To program your chipIgnite project on Caravel, connect the evaluation board using a USB micro B connector.
 
 ```bash
 pip3 install pyftdi
 
-cd firmware/blink
+cd firmware/chipignite/blink
 
 make clean flash
 ```
@@ -37,15 +52,12 @@ https://github.com/riscv/riscv-gnu-toolchain
 
 ### Diagnostics
 
-Makefiles in the firmware project directories use 
+ChipFoundry provides diagnostic tools for chipIgnite projects:
 
-> firmware/chipignite/util/caravel_hkflash.py 
+- **`firmware/chipignite/util/caravel_hkflash.py`** - Programs flash on the board through Caravel's housekeeping SPI interface
+- **`firmware/chipignite/util/caravel_hkdebug.py`** - Menu-driven debug interface for Caravel via housekeeping SPI
 
-to program the flash on the board through Caravel's housekeeping SPI interface.
-
-> firmware/chipignite/util/caravel_hkdebug.py 
-
-provides menu-driven debug through the housekeeping SPI interface for Caravel.
+These tools are used automatically by the Makefiles in the firmware project directories.
 
 ## Hardware
 
@@ -57,3 +69,9 @@ The current evaluation board for Caravel can be [found here](hardware/developmen
 - `vddio` is connected to `3.3V` through J5. The trace has to be cut if it is supplied externally
 
 The most updated breakout board for Caravel can be found [here](hardware/breakout/caravel-M.2-card-QFN)
+
+---
+
+**ChipFoundry** - Enabling chipIgnite projects with Caravel SoC support.
+
+For more information, visit [ChipFoundry on GitHub](https://github.com/chipfoundry).

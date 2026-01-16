@@ -1,10 +1,18 @@
 # chipIgnite Bringup Testing
 
-This directory provides instruction and firmware for testing projects the chipIgnite shuttles.
+<div align="center">
+  <img src="_docs/chipfoundry_color.png" alt="ChipFoundry Logo" width="200"/>
+  <br/>
+  <img src="_docs/chipignite-logo-blue.png" alt="chipIgnite Logo" width="300"/>
+</div>
 
-The current version of this document along with firmware example and tools can be found at
+**ChipFoundry** - Firmware and hardware support for chipIgnite projects using Caravel.
 
-https://github.com/efabless/caravel_board/tree/main/firmware/chipignite#readme
+This directory provides instruction and firmware for testing projects on the chipIgnite shuttles.
+
+The current version of this document along with firmware examples and tools can be found at
+
+https://github.com/chipfoundry/caravel_board/tree/main/firmware/chipignite#readme
 
 ## Hardware
 
@@ -37,11 +45,11 @@ A serial display can be connected to header J4 and is connected to the Tx serial
 
 The design files for the development board can be found at 
 
-https://github.com/efabless/caravel_board/tree/main/hardware/development/caravel-dev-v5-M.2
+https://github.com/chipfoundry/caravel_board/tree/main/hardware/development/caravel-dev-v5-M.2
 
 The design files for the M.2 breakout board for Caravel can be found at 
 
-https://github.com/efabless/caravel_board/tree/main/hardware/breakout/caravel-M.2-card-QFN
+https://github.com/chipfoundry/caravel_board/tree/main/hardware/breakout/caravel-M.2-card-QFN
 
 ## Firmware
 
@@ -69,15 +77,12 @@ https://github.com/riscv/riscv-gnu-toolchain
 
 ### Diagnostics
 
-Makefiles in the firmware project directories use 
+ChipFoundry provides diagnostic tools for chipIgnite projects:
 
-> util/caravel_hkflash.py 
+- **`util/caravel_hkflash.py`** - Programs flash on the board through Caravel's housekeeping SPI interface
+- **`util/caravel_hkdebug.py`** - Menu-driven debug interface for Caravel via housekeeping SPI
 
-to program the flash on the board through Caravel's housekeeping SPI interface.
-
-> util/caravel_hkdebug.py 
-
-provides menu-driven debug through the housekeeping SPI interface for Caravel.
+These tools are used automatically by the Makefiles in the firmware project directories.
 
 ### Running the example firmware Blink
 
@@ -99,3 +104,9 @@ to build the firmware.  Program the flash on the development board...
 > make flash
 
 Press reset to restart execution.  After a few seconds, you should see the LED for the mgmt GPIO begin to blink slowly.
+
+---
+
+**ChipFoundry** - Enabling chipIgnite projects with Caravel SoC support.
+
+For more information, visit [ChipFoundry on GitHub](https://github.com/chipfoundry).
