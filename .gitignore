@@ -1,8 +1,41 @@
+# IDE and Editor files
 .vscode/
 .DS_Store
-__pycache__
-*-backups
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+path/
+*.venv
+
+# KiCad generated files
 *.kicad_prl
 *fp-info-cache
 *.bak
 *.lck
+
+# Firmware build artifacts
+*.hex.orig
+*.hexe
+*.lst
+*.elf
+*.bin
+*.vvp
+*.vcd
+client
+*.o
+*.a
+
+# Backup files
+*-backups
