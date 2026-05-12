@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "caravel_footprints")(type "KiCad")(uri "/Users/jeffdi/Projects/caravel_board/hardware")(options "")(descr ""))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Caravel_board")(type "KiCad")(uri "/Users/jeffdi/Projects/caravel_board/hardware/symbols/Caravel_board.kicad_sym")(options "")(descr ""))
+)
