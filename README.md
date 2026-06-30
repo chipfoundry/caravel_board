@@ -61,7 +61,7 @@ These tools are used automatically by the Makefiles in the firmware project dire
 
 ## Hardware
 
-The current evaluation board for Caravel can be [found here](hardware/development/caravel-dev-v5-M.2)
+The current evaluation board for Caravel can be [found here](hardware/development/caravel-dev-v5-M.2-revB)
 
 - The clock is driven by X1 with a frequency of 10MHz. To drive the clock with custom frequency, disable X1 through J6 and use the external pin for `xclk`
 - The voltage regulator U5 and U6 supply `1.8V` and `3.3V` through J8 and J9. The traces have to be cut if they are supplied externally.

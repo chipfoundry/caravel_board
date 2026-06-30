@@ -45,7 +45,7 @@ A serial display can be connected to header J4 and is connected to the Tx serial
 
 The design files for the development board can be found at 
 
-https://github.com/chipfoundry/caravel_board/tree/main/hardware/development/caravel-dev-v5-M.2
+https://github.com/chipfoundry/caravel_board/tree/main/hardware/development/caravel-dev-v5-M.2-revB
 
 The design files for the M.2 breakout board for Caravel can be found at 
 
