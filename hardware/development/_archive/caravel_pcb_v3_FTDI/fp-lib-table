@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "Caravel_Board")(type "KiCad")(uri "/Users/jeffdi/Projects/caravel_board/hardware/footprints/Caravel_Board.pretty")(options "")(descr ""))
+  (lib (name "FT232HQ-REEL")(type "KiCad")(uri "${KIPRJMOD}/FT232HQ-REEL")(options "")(descr ""))
+)
